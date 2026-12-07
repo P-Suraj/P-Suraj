@@ -85,15 +85,23 @@ A full-stack link shortener with Redis caching and click analytics.
 
 ```mermaid
 flowchart TD
-    U(["👤 User: Send ₹500 to Ravi"]) --> L["🧠 LLM plans the transfer"]
+    U(["User: Send Rs 500 to Ravi"]) --> L["LLM plans the transfer"]
     L --> S
-    subgraph S["🛡️ Deterministic safety layer"]
+    subgraph S["Deterministic safety layer"]
         direction LR
-        A["🔐 Authenticate"] --> Z["✅ Authorize"] --> P["📜 Policy"] --> R["🚨 Fraud score"]
+        A["Authenticate"] --> Z["Authorize"] --> P["Policy check"] --> R["Fraud score"]
     end
-    S --> H{"🙋 Human approves?"}
-    H -->|Yes| X["💸 Execute exactly once"]
-    H -->|No| N["❌ Reject and explain why"]
+    S --> H{"Human approves?"}
+    H -->|Yes| X["Execute exactly once"]
+    H -->|No| N["Reject and explain why"]
+    classDef ai fill:#1f3a5f,stroke:#36bcf7,color:#ffffff
+    classDef ok fill:#14532d,stroke:#22c55e,color:#ffffff
+    classDef bad fill:#7f1d1d,stroke:#ef4444,color:#ffffff
+    classDef gate fill:#3b2f00,stroke:#facc15,color:#ffffff
+    class L ai
+    class X ok
+    class N bad
+    class A,Z,P,R,H gate
 ```
 
 > **The AI reasons. Deterministic code decides.** The model never touches money directly, so a confused or manipulated model cannot move funds.
@@ -102,15 +110,21 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    P["📱 Phone<br/>uploads PDF"] --> W["🌐 Web app<br/>React"]
-    W --> API["⚡ API<br/>FastAPI"]
-    API --> DB[("🗄️ PostgreSQL<br/>rules as DB functions")]
-    DB --> D["🖥️ Shop app<br/>C# .NET"]
-    D --> K{"👨‍💼 Shopkeeper<br/>approves"}
-    K --> PR["🖨️ Prints"]
+    P["Phone uploads PDF"] --> W["Web app (React)"]
+    W --> API["API (FastAPI)"]
+    API --> DB[("PostgreSQL")]
+    DB --> D["Shop app (C# .NET)"]
+    D --> K{"Shopkeeper approves"}
+    K --> PR["Printer prints"]
+    classDef user fill:#1f3a5f,stroke:#36bcf7,color:#ffffff
+    classDef cloud fill:#312e81,stroke:#818cf8,color:#ffffff
+    classDef shop fill:#14532d,stroke:#22c55e,color:#ffffff
+    class P user
+    class W,API,DB cloud
+    class D,K,PR shop
 ```
 
-> No USB drives, no WhatsApp downloads: the file goes straight from the customer to the shop printer.
+> No USB drives, no WhatsApp downloads: the file goes straight from the customer to the shop printer. Every business rule lives in the database, so the web app and the shop app can never disagree.
 
 ## 🛠️ Tech stack
 

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="1" stop-color="#121d31"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" x2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#a78bfa"/>
+    </linearGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#1b2a42" stroke-width="1"/>
+    </pattern>
+    <filter id="glow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="4" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="320" rx="16" fill="url(#bg)"/>
+  <rect width="1200" height="320" rx="16" fill="url(#grid)" opacity="0.7"/>
+
+  <text x="64" y="128" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="56" font-weight="700" fill="#e6edf3">Suraj Pandavula</text>
+  <rect x="66" y="150" width="96" height="4" rx="2" fill="url(#accent)"/>
+  <text x="64" y="198" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22" fill="#9fb3c8">Agentic AI · Automation · Backend Systems</text>
+  <text x="64" y="248" font-family="Consolas, Menlo, monospace" font-size="16" fill="#5b7a99">$ building systems where the model reasons and code decides<tspan fill="#38bdf8">_<animate attributeName="opacity" values="1;0;1" dur="1.1s" repeatCount="indefinite"/></tspan></text>
+
+  <text x="700" y="50" font-family="Consolas, Menlo, monospace" font-size="13" fill="#5b7a99">// how a request moves through my agents</text>
+
+  <g font-family="Consolas, Menlo, monospace" font-size="14" text-anchor="middle">
+    <line x1="830" y1="90" x2="860" y2="90" stroke="#2f4a6b" stroke-width="2"/>
+    <line x1="990" y1="90" x2="1020" y2="90" stroke="#2f4a6b" stroke-width="2"/>
+    <line x1="1085" y1="110" x2="1085" y2="200" stroke="#22c55e" stroke-width="2"/>
+    <line x1="1040" y1="110" x2="940" y2="200" stroke="#ef4444" stroke-width="2" stroke-dasharray="5 5"/>
+
+    <rect x="700" y="70" width="130" height="40" rx="8" fill="#0f1a2b" stroke="#2f4a6b"/>
+    <text x="765" y="95" fill="#c9d6e3">request</text>
+
+    <rect x="860" y="70" width="130" height="40" rx="8" fill="#10233d" stroke="#38bdf8"/>
+    <text x="925" y="95" fill="#7dd3fc">llm.plan()</text>
+
+    <rect x="1020" y="70" width="130" height="40" rx="8" fill="#2a2306" stroke="#facc15"/>
+    <text x="1085" y="95" fill="#fde68a">safety.check()</text>
+
+    <rect x="1020" y="200" width="130" height="40" rx="8" fill="#0e2a1a" stroke="#22c55e"/>
+    <text x="1085" y="225" fill="#86efac">execute_once()</text>
+
+    <rect x="860" y="200" width="130" height="40" rx="8" fill="#2b1010" stroke="#ef4444"/>
+    <text x="925" y="225" fill="#fca5a5">reject()</text>
+  </g>
+
+  <circle r="5" fill="#38bdf8" filter="url(#glow)">
+    <animateMotion dur="4s" repeatCount="indefinite" path="M765 90 L925 90 L1085 90 L1085 220"/>
+  </circle>
+</svg>

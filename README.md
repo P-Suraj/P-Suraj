@@ -85,15 +85,15 @@ A full-stack link shortener with Redis caching and click analytics.
 
 ```mermaid
 flowchart TD
-    U(["User: Send Rs 500 to Ravi"]) --> L["LLM plans the transfer"]
+    U(["User asks:<br/>Send Rs 500 to Ravi"]) --> L["LLM plans<br/>the transfer"]
     L --> S
     subgraph S["Deterministic safety layer"]
         direction LR
-        A["Authenticate"] --> Z["Authorize"] --> P["Policy check"] --> R["Fraud score"]
+        A["Authenticate"] --> Z["Authorize"] --> P["Policy<br/>check"] --> R["Fraud<br/>score"]
     end
-    S --> H{"Human approves?"}
-    H -->|Yes| X["Execute exactly once"]
-    H -->|No| N["Reject and explain why"]
+    S --> H{"Human<br/>approves?"}
+    H -->|Yes| X["Execute<br/>exactly once"]
+    H -->|No| N["Reject and<br/>explain why"]
     classDef ai fill:#1f3a5f,stroke:#36bcf7,color:#ffffff
     classDef ok fill:#14532d,stroke:#22c55e,color:#ffffff
     classDef bad fill:#7f1d1d,stroke:#ef4444,color:#ffffff
@@ -110,12 +110,12 @@ flowchart TD
 
 ```mermaid
 flowchart LR
-    P["Phone uploads PDF"] --> W["Web app (React)"]
-    W --> API["API (FastAPI)"]
+    P["Phone<br/>uploads PDF"] --> W["Web app<br/>React"]
+    W --> API["API<br/>FastAPI"]
     API --> DB[("PostgreSQL")]
-    DB --> D["Shop app (C# .NET)"]
-    D --> K{"Shopkeeper approves"}
-    K --> PR["Printer prints"]
+    DB --> D["Shop app<br/>C# .NET"]
+    D --> K{"Shopkeeper<br/>approves"}
+    K --> PR["Printer<br/>prints"]
     classDef user fill:#1f3a5f,stroke:#36bcf7,color:#ffffff
     classDef cloud fill:#312e81,stroke:#818cf8,color:#ffffff
     classDef shop fill:#14532d,stroke:#22c55e,color:#ffffff

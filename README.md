@@ -84,18 +84,33 @@ A full-stack link shortener with Redis caching and click analytics.
 ## 🧠 How EVA Agent keeps AI safe around money
 
 ```mermaid
-flowchart LR
-    U(["👤 User: Send ₹500 to Ravi"]) --> L["🧠 LLM proposes a transfer"]
-    L --> A["🔐 Authenticate"]
-    A --> Z["✅ Authorize"]
-    Z --> P["📜 Policy check"]
-    P --> R["🚨 Fraud risk score"]
-    R --> H{"🙋 Human approves?"}
+flowchart TD
+    U(["👤 User: Send ₹500 to Ravi"]) --> L["🧠 LLM plans the transfer"]
+    L --> S
+    subgraph S["🛡️ Deterministic safety layer"]
+        direction LR
+        A["🔐 Authenticate"] --> Z["✅ Authorize"] --> P["📜 Policy"] --> R["🚨 Fraud score"]
+    end
+    S --> H{"🙋 Human approves?"}
     H -->|Yes| X["💸 Execute exactly once"]
     H -->|No| N["❌ Reject and explain why"]
 ```
 
 > **The AI reasons. Deterministic code decides.** The model never touches money directly, so a confused or manipulated model cannot move funds.
+
+## 🖨️ How AutoPrint gets a PDF from a phone to a printer
+
+```mermaid
+flowchart LR
+    P["📱 Phone<br/>uploads PDF"] --> W["🌐 Web app<br/>React"]
+    W --> API["⚡ API<br/>FastAPI"]
+    API --> DB[("🗄️ PostgreSQL<br/>rules as DB functions")]
+    DB --> D["🖥️ Shop app<br/>C# .NET"]
+    D --> K{"👨‍💼 Shopkeeper<br/>approves"}
+    K --> PR["🖨️ Prints"]
+```
+
+> No USB drives, no WhatsApp downloads: the file goes straight from the customer to the shop printer.
 
 ## 🛠️ Tech stack
 
@@ -110,17 +125,6 @@ flowchart LR
   <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" />
   <img src="https://img.shields.io/badge/Keycloak-4D4D4D?style=flat-square&logo=keycloak&logoColor=white" />
   <img src="https://img.shields.io/badge/ESP32-E7352C?style=flat-square&logo=espressif&logoColor=white" />
-</p>
-
-## 📊 GitHub at a glance
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=P-Suraj&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=P-Suraj&layout=compact&theme=tokyonight&hide_border=true" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=P-Suraj&theme=tokyonight&hide_border=true" />
 </p>
 
 ## 🏆 Highlights

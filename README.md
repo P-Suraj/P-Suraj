@@ -33,7 +33,7 @@ studying:   B.Tech CSE @ Amrita Vishwa Vidyapeetham (2024 - 2028)
 
 ```mermaid
 flowchart TD
-    U(["User asks:<br/>Send Rs 500 to Ravi"]) --> L["LLM plans<br/>the transfer"]
+    U(["User asks:<br/>Send Rs 500<br/>to Ravi"]) --> L["LLM plans<br/>the transfer"]
     L --> S
     subgraph S["Deterministic safety layer"]
         direction LR

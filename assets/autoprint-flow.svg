@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+<defs>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x=".5" y=".5" width="1199" height="259" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="36" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="13" fill="#8b949e" letter-spacing="2">AUTOPRINT / PHONE TO PRINTER, NOTHING IN BETWEEN</text>
+<line x1="110" y1="120" x2="1085" y2="120" stroke="#30363d" stroke-width="2"/>
+<line x1="110" y1="120" x2="1085" y2="120" stroke="#36bcf7" stroke-width="2" stroke-dasharray="4 14" opacity=".7"><animate attributeName="stroke-dashoffset" values="18;0" dur="0.5s" repeatCount="indefinite"/></line>
+<rect x="48" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#36bcf7" stroke-opacity=".8"/>
+<rect x="48" y="88" width="124" height="64" rx="12" fill="#36bcf7" fill-opacity=".2" stroke="#36bcf7" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.00;0.02;0.12;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="110" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Phone</text>
+<text x="110" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">uploads PDF</text>
+<rect x="243" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#818cf8" stroke-opacity=".8"/>
+<rect x="243" y="88" width="124" height="64" rx="12" fill="#818cf8" fill-opacity=".2" stroke="#818cf8" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.14;0.16;0.26;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="305" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Web app</text>
+<text x="305" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">React</text>
+<rect x="438" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#818cf8" stroke-opacity=".8"/>
+<rect x="438" y="88" width="124" height="64" rx="12" fill="#818cf8" fill-opacity=".2" stroke="#818cf8" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.28;0.30;0.40;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="500" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">API</text>
+<text x="500" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">FastAPI</text>
+<rect x="633" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#818cf8" stroke-opacity=".8"/>
+<rect x="633" y="88" width="124" height="64" rx="12" fill="#818cf8" fill-opacity=".2" stroke="#818cf8" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.42;0.44;0.54;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="695" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">PostgreSQL</text>
+<text x="695" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">rules live here</text>
+<rect x="828" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity=".8"/>
+<rect x="828" y="88" width="124" height="64" rx="12" fill="#22c55e" fill-opacity=".2" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.56;0.58;0.68;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="890" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Shop app</text>
+<text x="890" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">C# .NET</text>
+<rect x="1023" y="88" width="124" height="64" rx="12" fill="#161b22" stroke="#22c55e" stroke-opacity=".8"/>
+<rect x="1023" y="88" width="124" height="64" rx="12" fill="#22c55e" fill-opacity=".2" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;0;0" keyTimes="0;0.72;0.74;0.84;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="1085" y="118" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Printer</text>
+<text x="1085" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">prints</text>
+<g><animateTransform attributeName="transform" type="translate" values="110 58;1085 58;1085 58" keyTimes="0;0.72;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.72;.74;1" dur="7.0s" repeatCount="indefinite"/><path d="M-9 -12 h12 l6 6 v18 h-18 Z" fill="#e2e8f0" filter="url(#g)"/><path d="M3 -12 v6 h6" fill="#94a3b8"/><rect x="-5" y="-1" width="10" height="1.6" fill="#ef4444"/><rect x="-5" y="3" width="10" height="1.6" fill="#94a3b8"/></g>
+<rect x="1063" y="152" width="44" height="0" fill="#e2e8f0" filter="url(#g)"><animate attributeName="height" values="0;0;40;40;0" keyTimes="0;.74;.88;.97;1" dur="7.0s" repeatCount="indefinite"/></rect>
+<text x="600" y="230" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="14" fill="#c9d1d9">no USB drives. no WhatsApp downloads. piloted in 12 print shops across Hyderabad and Kerala</text>
+</svg>

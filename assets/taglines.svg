@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="50" viewBox="0 0 1200 50">
+<defs>
+<clipPath id="t0"><rect x="255" y="0" height="50" width="0"><animate attributeName="width" values="0;0;694;694;0;0" keyTimes="0.000;0.000;0.060;0.200;0.240;1.000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="t1"><rect x="310" y="0" height="50" width="0"><animate attributeName="width" values="0;0;585;585;0;0" keyTimes="0.000;0.250;0.310;0.450;0.490;1.000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="t2"><rect x="291" y="0" height="50" width="0"><animate attributeName="width" values="0;0;621;621;0;0" keyTimes="0.000;0.500;0.560;0.700;0.740;1.000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="t3"><rect x="310" y="0" height="50" width="0"><animate attributeName="width" values="0;0;585;585;0;0" keyTimes="0.000;0.750;0.810;0.950;0.990;1.000" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<text x="600" y="32" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="20" font-weight="600" fill="#36bcf7" clip-path="url(#t0)">the LLM reasons. deterministic code makes the final call.</text>
+<text x="600" y="32" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="20" font-weight="600" fill="#36bcf7" clip-path="url(#t1)">shipped to real print shops, not just localhost.</text>
+<text x="600" y="32" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="20" font-weight="600" fill="#36bcf7" clip-path="url(#t2)">exactly-once over at-least-once. every single time.</text>
+<text x="600" y="32" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="20" font-weight="600" fill="#36bcf7" clip-path="url(#t3)">agents that are safe before they are autonomous.</text>
+</svg>

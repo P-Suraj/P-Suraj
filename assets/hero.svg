@@ -102,7 +102,7 @@
 <g transform="rotate(0 150 140)"><circle cx="150" cy="140" r="96" fill="none" stroke="#36bcf7" stroke-opacity=".25" stroke-dasharray="3 9"/><animateTransform attributeName="transform" type="rotate" values="0 150 140;360 150 140" dur="30s" repeatCount="indefinite"/></g>
 <text x="290" y="118" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" fill="#7dd3fc" letter-spacing="3" opacity=".85">HELLO, WORLD. I AM</text>
 <text x="286" y="178" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="62" font-weight="800" fill="url(#tx)" letter-spacing="2" filter="url(#glow)">SURAJ PANDAVULA</text>
-<text x="290" y="215" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="18" fill="#e2e8f0">&gt; agentic AI · automation · distributed systems<tspan fill="#36bcf7"> ▌<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
+<text x="290" y="215" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="18" fill="#e2e8f0">&gt; innovator · builder · agentic AI<tspan fill="#36bcf7"> ▌<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text>
 <line x1="980" y1="70" x2="1060" y2="55" stroke="#334155" stroke-width="1"/>
 <line x1="980" y1="70" x2="1060" y2="115" stroke="#334155" stroke-width="1"/>
 <line x1="980" y1="70" x2="1060" y2="175" stroke="#334155" stroke-width="1"/>

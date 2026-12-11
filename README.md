@@ -1,9 +1,9 @@
 <p align="center">
-<img src="./assets/hero.svg" width="100%" alt="Suraj Pandavula: Agentic AI, Automation, Distributed Systems" />
+<img src="./assets/hero.svg" width="100%" alt="Suraj Pandavula: innovator, builder, agentic AI" />
 </p>
 
 <p align="center">
-<img src="./assets/taglines.svg" width="100%" alt="the LLM reasons. deterministic code makes the final call." />
+<img src="./assets/taglines.svg" width="100%" alt="I find real problems and build the fix." />
 </p>
 
 <p align="center">
@@ -19,7 +19,7 @@
 I build software that leaves the laptop and survives real users. I have taken products into print shops and water supply shops, and I design AI agents where the model reasons but deterministic code makes the final call.
 
 <p align="center">
-<img src="./assets/terminal.svg" width="100%" alt="focus: agentic AI, automation, backend and distributed systems. shipped: AutoPrint to print shops, SmartPipe to water supply shops. principles: safety before autonomy, exactly-once over at-least-once, test it in the field. studying: B.Tech CSE at Amrita Vishwa Vidyapeetham (2024 - 2028)" />
+<img src="./assets/terminal.svg" width="100%" alt="focus: agentic AI, automation, backend and distributed systems. shipped: AutoPrint to print shops, SmartPipe to water supply shops. principles: safety before autonomy, exactly-once over at-least-once, test it in the field. studying: B.Tech CSE at Amrita Vishwa Vidyapeetham (2024 - 2028). building since: 6th grade (school innovation lab). usually found: library" />
 </p>
 
 <img src="./assets/divider.svg" width="100%" />
@@ -33,6 +33,12 @@ I build software that leaves the laptop and survives real users. I have taken pr
 | [**FinFlow**](https://github.com/P-Suraj/FinFlow-Distributed-Merchant-Payment-Processing-Platform) | Merchant payment platform with ledger accounting, where a retried payment can never charge twice. | Java, Spring Boot, Redis, RabbitMQ |
 | [**DocuBrain**](https://github.com/P-Suraj/DocuBrain-Backend) | Chat with your PDFs: local embeddings, vector search and Llama 3.3 answering from your own documents. | Node.js, MongoDB Vector Search |
 | [**SyncSpace**](https://github.com/P-Suraj/SyncSpace) | Real-time collaborative code editor where many people type at once without conflicts, using CRDTs. | Node.js, Socket.io, React, Yjs |
+
+## How I got here
+
+<p align="center">
+<img src="./assets/timeline.svg" width="100%" alt="Timeline: joined the school innovation lab in 6th grade, 4x national innovation competition finalist, CSIR Jigyasa 2nd prize at 16 for a solution for farmers, AutoPrint piloted in 12 print shops, SmartPipe running in water supply shops, EVA Agent and Flipkart GRiD semi-finalist." />
+</p>
 
 ## Inside EVA Agent
 

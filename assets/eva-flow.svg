@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+<defs>
+<filter id="g" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<rect x=".5" y=".5" width="1199" height="299" rx="14" fill="#0d1117" stroke="#30363d"/>
+<text x="30" y="36" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="13" fill="#8b949e" letter-spacing="2">EVA AGENT / THE MODEL PROPOSES, CODE DECIDES</text>
+<line x1="80" y1="140" x2="1110" y2="140" stroke="#30363d" stroke-width="2" stroke-dasharray="6 6"><animate attributeName="stroke-dashoffset" values="12;0" dur="0.6s" repeatCount="indefinite"/></line>
+<rect x="345" y="78" width="470" height="124" rx="12" fill="#facc15" fill-opacity=".04" stroke="#facc15" stroke-opacity=".5" stroke-dasharray="4 4"/>
+<text x="580" y="70" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="12" fill="#facc15" letter-spacing="2">DETERMINISTIC SAFETY LAYER</text>
+<rect x="38.0" y="110" width="84" height="60" rx="10" fill="#161b22" stroke="#36bcf7" stroke-opacity=".7"/>
+<rect x="38.0" y="110" width="84" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.000;0.010;0.050;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="80" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">User</text>
+<text x="80" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">request</text>
+<rect x="182.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#36bcf7" stroke-opacity=".7"/>
+<rect x="182.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.080;0.090;0.130;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="230" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">LLM</text>
+<text x="230" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">plans</text>
+<rect x="357.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#facc15" stroke-opacity=".7"/>
+<rect x="357.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.160;0.170;0.210;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="405" y="145" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Auth</text>
+<rect x="472.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#facc15" stroke-opacity=".7"/>
+<rect x="472.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.200;0.210;0.250;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="520" y="145" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Authorize</text>
+<rect x="587.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#facc15" stroke-opacity=".7"/>
+<rect x="587.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.240;0.250;0.290;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="635" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Policy</text>
+<text x="635" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">check</text>
+<rect x="702.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#facc15" stroke-opacity=".7"/>
+<rect x="702.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.280;0.290;0.330;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="750" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Fraud</text>
+<text x="750" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">score</text>
+<rect x="857.0" y="110" width="96" height="60" rx="10" fill="#161b22" stroke="#a78bfa" stroke-opacity=".7"/>
+<rect x="857.0" y="110" width="96" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.360;0.370;0.410;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="905" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Human</text>
+<text x="905" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">approves</text>
+<rect x="1068.0" y="110" width="84" height="60" rx="10" fill="#161b22" stroke="#22c55e" stroke-opacity=".7"/>
+<rect x="1068.0" y="110" width="84" height="60" rx="10" fill="#22c55e" fill-opacity=".18" stroke="#22c55e" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.35;.35;0;0" keyTimes="0;0.460;0.470;0.510;.54;.55;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="1110" y="137" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="15" font-weight="700" fill="#e6edf3">Execute</text>
+<text x="1110" y="156" text-anchor="middle" font-family="Segoe UI,Ubuntu,Helvetica Neue,Arial,sans-serif" font-size="12" fill="#8b949e">exactly once</text>
+<circle cy="96" r="7" fill="#22c55e" filter="url(#g)"><animate attributeName="cx" values="80;230;230;405;520;635;750;905;905;1110;1110" keyTimes="0;0.08;0.11;0.16;0.2;0.24;0.28;0.36;0.41;0.46;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.51;1" dur="12.0s" repeatCount="indefinite"/></circle>
+<circle cy="96" r="7" fill="#ef4444" filter="url(#g)" opacity="0"><animate attributeName="cx" values="230;230;405;520;620;620" keyTimes="0;0.58;0.64;0.68;0.72;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.579;.58;.9;.93;1" dur="12.0s" repeatCount="indefinite"/><animate attributeName="r" values="7;7;12;7;7" keyTimes="0;.72;.74;.76;1" dur="12.0s" repeatCount="indefinite"/></circle>
+<rect x="587" y="110" width="96" height="60" rx="10" fill="#ef4444" fill-opacity=".2" stroke="#ef4444" stroke-width="2" opacity="0" filter="url(#g)"><animate attributeName="opacity" values="0;0;1;.4;1;.4;1;0;0" keyTimes="0;.72;.73;.77;.81;.85;.89;.93;1" dur="12.0s" repeatCount="indefinite"/></rect>
+<text x="635" y="196" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="13" font-weight="700" fill="#ef4444" opacity="0">BLOCKED<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.73;.74;.92;.93;1" dur="12.0s" repeatCount="indefinite"/></text>
+<text x="600" y="266" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="14" fill="#c9d1d9" opacity="0">✓ legit transfer: LLM plans, every gate passes, human approves, money moves exactly once<animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;.03;.52;.55;1" dur="12.0s" repeatCount="indefinite"/></text>
+<text x="600" y="266" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="14" fill="#fca5a5" opacity="0">✕ manipulated request: stopped at the policy gate. the model never touches money<animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;.57;.6;.92;.95;1" dur="12.0s" repeatCount="indefinite"/></text>
+</svg>

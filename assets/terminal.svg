@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="265" viewBox="0 0 1200 265">
+<defs>
+<clipPath id="c0"><rect x="40" y="70" height="30" width="0"><animate attributeName="width" values="0;0;311;311;0" keyTimes="0;0.0187;0.0938;.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c1"><rect x="40" y="100" height="30" width="0"><animate attributeName="width" values="0;0;646;646;0" keyTimes="0;0.1250;0.2125;.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c2"><rect x="40" y="130" height="30" width="0"><animate attributeName="width" values="0;0;682;682;0" keyTimes="0;0.2250;0.3125;.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c3"><rect x="40" y="160" height="30" width="0"><animate attributeName="width" values="0;0;863;863;0" keyTimes="0;0.3250;0.4250;.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+<clipPath id="c4"><rect x="40" y="190" height="30" width="0"><animate attributeName="width" values="0;0;628;628;0" keyTimes="0;0.4375;0.5188;.97;1" dur="16.0s" repeatCount="indefinite"/></rect></clipPath>
+</defs>
+<rect x=".5" y=".5" width="1199" height="264" rx="14" fill="#0d1117" stroke="#30363d"/>
+<path d="M.5 40 V14.5 a14 14 0 0 1 14 -14 H1185.5 a14 14 0 0 1 14 14 V40 Z" fill="#161b22"/>
+<circle cx="24" cy="20" r="6" fill="#ff5f57"/>
+<circle cx="44" cy="20" r="6" fill="#febc2e"/>
+<circle cx="64" cy="20" r="6" fill="#28c840"/>
+<text x="600.0" y="25" text-anchor="middle" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="13" fill="#8b949e">suraj@future: ~</text>
+<text x="40" y="90" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve" clip-path="url(#c0)"><tspan fill="#22c55e">suraj@future</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#36bcf7">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#e2e8f0">cat about.yaml</tspan></text>
+<text x="40" y="120" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve" clip-path="url(#c1)"><tspan fill="#f472b6">focus:</tspan><tspan fill="#c9d1d9">      [agentic AI, automation, backend &amp; distributed systems]</tspan></text>
+<text x="40" y="150" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve" clip-path="url(#c2)"><tspan fill="#f472b6">shipped:</tspan><tspan fill="#c9d1d9">    [AutoPrint -&gt; print shops, SmartPipe -&gt; water supply shops]</tspan></text>
+<text x="40" y="180" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve" clip-path="url(#c3)"><tspan fill="#f472b6">principles:</tspan><tspan fill="#c9d1d9"> [safety before autonomy, exactly-once over at-least-once, test it in the field]</tspan></text>
+<text x="40" y="210" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve" clip-path="url(#c4)"><tspan fill="#f472b6">studying:</tspan><tspan fill="#c9d1d9">   B.Tech CSE @ Amrita Vishwa Vidyapeetham (2024 - 2028)</tspan></text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5312;0.5323;.97;1" dur="16.0s" repeatCount="indefinite"/><text x="40" y="240" font-family="SFMono-Regular,Consolas,Menlo,Liberation Mono,monospace" font-size="15" xml:space="preserve"><tspan fill="#22c55e">suraj@future</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#36bcf7">~</tspan><tspan fill="#8b949e">$ </tspan><tspan fill="#36bcf7">▋<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;.5;.5;1" dur="1s" repeatCount="indefinite"/></tspan></text></g>
+</svg>
